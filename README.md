@@ -1,0 +1,2 @@
+# Book Data Processing Java Project
+Book Data Processing System - A Java application that processes book data from CSV files (1995-2010) with three main features: Part1 categorizes books by genre (8 categories) with syntax validation, Part2 validates ISBN checksums and business rules with object serialization, and Part3 provides an interactive menu for browsing categorized data. The project includes comprehensive error handling, custom exceptions, and generates categorized output files with detailed error logging for malformed or invalid records.
